@@ -499,3 +499,30 @@ See also Apple Recovery (DFU) USB Drivers
 - [Install iOS device drivers on Windows without installing iTunes - Ask Different](https://apple.stackexchange.com/questions/34651/install-ios-device-drivers-on-windows-without-installing-itunes)
 - [Restart the Apple Mobile Device Service (AMDS) on Windows - Apple Support](https://support.apple.com/en-us/102347) - If an iPhone, iPad, or iPod touch isn’t recognized on Windows
 - [How to download "Apple Mobile Device USB … - Apple Community](https://discussions.apple.com/thread/7466913?sortBy=rank)
+
+## Backup photos
+
+1. create an album
+2. add all photo that need to move copied
+3. use a software like iMazing, iExplorer, AnyTrans, OpenExtract (after a backup) or AirDrop to copy image from that album
+4. go inside the album, select all photos then use "delete" to delete all photo from the device (not only from the album)
+
+- [How to Erase All Photos on an iPhone: 6 Quick Methods](https://www.wikihow.com/IPhone-How-to-Erase-All-Photos#Deleting-All-Photos-in-an-Album)
+
+
+## Device content
+
+Paid solutions:
+
+- [iMazing | iPhone, iPad & iPod Manager for Mac & PC](https://imazing.com/)
+- [iPhone Transfer Software for Mac & Windows · iExplorer](https://macroplant.com/iexplorer)
+- [AnyTrans® - Manage All Your Apple iProducts - Official Version](https://www.imobie.com/anytrans/)
+
+Free and open souce solutions:
+
+- [OpenExtract — Free, open-source iPhone backup extractor](https://www.openextract.app/)
+- [GitHub - momenbasel/Phosphor: Free and open-source iOS device manager for macOS. Browse backups, export messages, extract photos, manage apps - no subscriptions, no iCloud lock-in. · GitHub](https://github.com/momenbasel/Phosphor)
+-
+- [OpenExtract — Free, open-source iPhone backup extractor](https://www.openextract.app/)
+- [GitHub - momenbasel/Phosphor: Free and open-source iOS device manager for macOS. Browse backups, export messages, extract photos, manage apps - no subscriptions, no iCloud lock-in. · GitHub](https://github.com/momenbasel/Phosphor)
+- [GitHub - MaxiHuHe04/iTunes-Backup-Explorer: A graphical tool that can extract and replace files from encrypted and non-encrypted iOS backups · GitHub](https://github.com/MaxiHuHe04/iTunes-Backup-Explorer)

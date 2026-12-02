@@ -8,6 +8,8 @@ Appliquer de la cire et faire évaporer (avec un chalumeau) https://www.youtube.
 > Avec l'acier corten, pas besoin de traiter le métal. Son oxydation naturelle est sa protection.
 
 - [2. Aménager une cour : poser des bordures de massifs en tôle d'acier -Bricolage avec Robert - YouTube](https://www.youtube.com/watch?v=jb5t39NH0Rk)
+- [Cours simple sur l'usinage - Tournage - Rocd@cier](https://www.rocdacier.com/cours-tournage-usinage/)
+- [Cours chaudronnerie, formation complète pour chaudronniers](https://www.rocdacier.com/cours-de-chaudronnerie/)
 
 ## Casting
 
@@ -74,6 +76,7 @@ Weld shrink: start corner outside, then the oposite, then both sides before is c
 - [Les Ateliers d'ICI](https://lesateliersdici.podia.com/) - Cours de soudure
 - [STAGES pour PARTICULIERS - STAGES DE SOUDURE GILBERT KADYSZEWSKI](https://www.kgilbert.fr/gilbert-kadyszewski-formateur/stages-pour-particuliers/)
 - [Brasure à l'étain JE te montre quand poser ton étain - YouTube](https://www.youtube.com/shorts/FSYPRr5JCew)
+- [Soudage, Tous les cours TIG, MIG, MAG, à l'arc EE - Rocd@cier](https://www.rocdacier.com/cours-de-soudage/)
 
 ### Plomberie
 
@@ -86,7 +89,17 @@ brasage fort (résistance : 40 à 50 Kg/mm², température nécéssaire : > 450�
 - [Le brasage](http://herve.silve.pagesperso-orange.fr/brasage.htm)
 - [Un avis sur brasure "tendre" étain-cuivre ??? - 14 messages](https://www.forumconstruire.com/construire/topic-99290.php#1275876)
 
-## Remove stripped screw
+## Screw
+
+- [Quelle longueur de vis choisir ? Méthode de calcul | Marleva](https://www.marleva.net/contenu/27-comment-calculer-longueur-vis)
+- [Foret avant-trou métal : comment choisir le bon diamètre ? | Marleva](https://www.marleva.net/contenu/31-choisir-foret-avant-trou-visser-metal)
+- [Couple de serrage vis et boulons : tableau par classe | Marleva](https://www.marleva.net/contenu/30-couple-de-serrage-tableau-reference)
+- [Tarauder un filetage dans le métal : technique et conseils | Marleva](https://www.marleva.net/contenu/29-comment-tarauder-filetage-metal)
+- [Vis 8.8, 10.9, 12.9 : classes de résistance expliquées | Marleva](https://www.marleva.net/contenu/23-classes-de-resistance-88-109-129-que-signifient-elles-et-laquelle-choisir)
+- [Comment dévisser un écrou rouillé | Marleva](https://www.marleva.net/contenu/16-comment-devisser-un-ecrou-rouille)
+- [Visserie : guide complet pour choisir la bonne vis | Marleva](https://www.marleva.net/contenu/7-visserie-tout-ce-que-vous-devez-savoir-pour-bien-choisir)
+
+### Remove stripped screw
 
 ...or bolt
 
@@ -96,6 +109,51 @@ brasage fort (résistance : 40 à 50 Kg/mm², température nécéssaire : > 450�
 - pate à roder / lapping paste
 
 - [Mécanique moto : extraire une vis foirée facilement ! - YouTube](https://www.youtube.com/watch?v=lNRpww-45Oo)
+
+## Drilling
+
+See also [Screw](#screw)
+
+- [Cours complet sur le perçage métal | Rocdacier](https://www.rocdacier.com/cours-sur-le-percage/)
+
+> La vitesse de coupe est la distance parcourue en une minute, par un point situé sur le listel du foret. Elle est exprimée en m/min. Elle est fonction du matériau percé, de la qualité du foret et de la lubrification.
+>
+> - Pour un acier S235 la vitesse indicative est comprise entre 20 à 40 m/min
+> - Pour un acier S355 la vitesse indicative est comprise entre 23 à 30 m/min
+> - Pour une fonte la vitesse indicative est comprise entre 12 à 18 m/min
+> - Pour un acier inox austénitique la vitesse indicative est comprise entre 10 à 20 m/min
+> - Pour un aluminium et ses alliages la vitesse indicative est comprise entre 30 à 60 m/min
+> - Pour un cuivre et ses alliages la vitesse indicative est comprise entre 30 à 60 m/min
+>
+> La lubrification est indispensable pour améliorer la qualité du travail et limiter l’usure des forêts. Si malgré tout un perçage à sec doit être effectué, la vitesse de coupe devra être réduite d’environ 50%.
+>
+> — [Cours complet sur le perçage métal | Rocdacier](https://www.rocdacier.com/cours-sur-le-percage/)
+
+> N= Vc / pi × d
+> (VC est exprimé en mètre)
+>
+> 25<Vc<35 m/min.  => 30
+> D= 16mm
+>
+> 30 /(pi × 16xm×10^-3) = 596 tr/min
+
+> simplifié : 9000 / D pour l'acier de base
+
+> N(t/mn) =1000 Vc(m/s)/Pi*D(mm)
+
+> 50 mètres dans de l'aluminium, 30 dans de l'acier (valeurs safe)
+
+> Ce qu il faut retenir pour les bricoleurs si la matière et tendre genre Alu faire tourner plus vite si c'est de l acier tourner moins vite ....
+
+- [Quelle est la vitesse idéale d'un foret ? (ça ne s'est pas passé comme prévu 💀) - YouTube](https://www.youtube.com/shorts/qcvar2oGTZc) - voir les commentaires
+
+## Threading
+
+- [Taraudage — Wikipédia](https://fr.wikipedia.org/wiki/Taraudage)
+- [Threading (manufacturing) - Wikipedia](https://en.wikipedia.org/wiki/Threading_%28manufacturing%29)
+- écrou à sertir / insert avec ou sans collerette
+	- [J'ai économisé 100€ de pince à sertir avec cette astuce 🔧 #soudure #bricolage #astuce #pourtoi - YouTube](https://www.youtube.com/shorts/_ilFWB9cpoU) - l'installer sans pince spécifique
+- taraudage minimum de 2.5x le pas de vis dans de l'acier (épaisseur du métal), voir le taraudage minimum du diamètre de la vis
 
 ## Black oxide coating
 
@@ -113,6 +171,28 @@ brasage fort (résistance : 40 à 50 Kg/mm², température nécéssaire : > 450�
 ## Tools
 
 - [Metalprofi Machines à métal Holzprofi France](https://holzprofi.fr/62-metalprofi)
+
+## Lathe
+
+Aka tour
+
+- [Usinage à la perceuse a colonne ("tour du semi-pauvre") - YouTube](https://www.youtube.com/watch?v=-_RtfAw9F7s)
+- [Démonstration usinage au tour du pauvre - YouTube](https://www.youtube.com/watch?v=g8I1xtHdh7Q)
+- [Usinage du nouvel arbre de transmission - Restauration d'une perceuse radiale victorienne partie 17 - YouTube](https://www.youtube.com/watch?v=DsqdWj2hdPk) - cf comments
+> le probleme classique de la perceuse a colonne: du fait que l'outil soit approché de la pièce avec un pivot (et non pas une glissière), si jamais il accroche trop ca choppe tout le plateau et le balance sur la pièce...
+> [...]
+> Le point de pivot doit être situé pile SOUS le point de travail.
+> En cas d'accrochage l'étau est rejeté en éloignement: risque de casse=0
+> Travail acier sur perceuse à colonne:le point d'attaque doit se situer en retrait de la perpendiculaire(dans le sens rotation),l'attaque est gérée par la poussée de la main.
+> Outils de coupe=Forêts béton(carbure) affûtage disque diamant (eau courante) dans la forme nécessaire au travail
+> [...]
+> Pourrait être sécurisé avec un mandrin fixé sur la table en regard de l'autre (genre travail "entre pointes") et de plus, si il y a du jeu dans le mandrin, l'usinage est légèrement conique.
+> [...]
+> Pour une pièce longue, j'ai fait une pointe acier genre tour et je fixe le truc à tourner en haut dans le mandrin et bas centré dans la pointe.
+> Avec un second mandrin c'est mieux, un mandrin en bas qui tourne dans un roulement à bille fixé sur le plateau (roulement simplement enfoncé dans un logement ad-hoc creusé dans une planche dure),bien bloqué ça permet une rotation parfaite et un travail plus précis.(on peut enlever plus de métal sans jeu et sans casse).
+
+
+- [Lathe - Wikipedia](https://en.wikipedia.org/wiki/Lathe)
 
 ## Metal box
 

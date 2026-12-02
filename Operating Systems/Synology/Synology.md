@@ -45,6 +45,10 @@ It could be an issue with the power supply / power adapter.
 - [Spare Parts | Synology Inc.](https://www.synology.com/en-us/products/spare_parts)
 - [Abnormal power failure on drives, data scrubbing required : r/synology](https://www.reddit.com/r/synology/comments/ruyze6/abnormal_power_failure_on_drives_data_scrubbing/)
 
+## DSM
+
+- [Converting ds1515+ into ds1517+ DSM 7.2 - Hardware Modding - XPEnology Community](https://xpenology.com/forum/topic/69328-converting-ds1515-into-ds1517-dsm-72/)
+
 ## Security
 
 - [Hardening access to your Synology Diskstation, be prepared – Q&D](https://www.wijngaard.org/hardening-access-to-your-synology-diskstation-and-prepare/)

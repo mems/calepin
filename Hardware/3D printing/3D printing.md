@@ -28,3 +28,11 @@ Use compressed powdered salt to "cast" in place the model the remelting with ove
 Aka failament, make filament
 
 - [Recycle your failed 3D prints! Make new filament at home. - YouTube](https://www.youtube.com/watch?v=vqWwUx8l_Io&feature=share)
+
+## Material
+
+- polyamide (PA) / nylon : solidité, résistance chimique élevée, durabilité, stabilité dimensionnelle et résistance à la chaleur
+- PPA-CF / PPA (polyphthalamide) nylon: higher strength and stiffness plus better heat and chemical resistance than standard nylons. Commonly used for end-use parts in areas like automotive, aerospace, and electrical/electronics, and it typically needs a printer with an enclosure (for temperature control) and a hardened steel (or similar abrasion-resistant) nozzle
+
+- [Nylon 3D Printing Guide: Compare Processes, Materials, and Applications | Formlabs](https://formlabs.com/blog/nylon-3d-printing/)
+- [PPA/PPS-CF printing guide | Bambu Lab Wiki](https://wiki.bambulab.com/en/h2/manual/PPA-PPS-printing-guide)

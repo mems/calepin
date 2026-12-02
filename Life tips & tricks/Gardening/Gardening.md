@@ -37,6 +37,16 @@ Anti-cochenille, mouche blanche ([Aleurode](https://fr.wikipedia.org/wiki/Aleuro
 - [La recette naturelle anti-cochenilles du 24 août 2013 - France Inter](https://www.franceinter.fr/emissions/la-main-verte/la-main-verte-24-aout-2013)
 - [Cochenille : identification et traitement naturel pour s'en débarrasser](https://web.archive.org/web/20220628215840/https://www.promessedefleurs.com/conseil-plantes-jardin/ficheconseil/cochenille)
 
+## Désherbant
+
+- [Chlorate de sodium — Wikipédia](https://fr.wikipedia.org/wiki/Chlorate_de_sodium) - "solution à 10 grammes par litre d'eau"
+- eau bouillante, marche surtout pour les plantes annuelles
+	- [Sainte-Croix teste l'eau bouillante, Désherbant, Dibo WeedKiller (Grunderco) - YouTube](https://www.youtube.com/watch?v=6WMb7-day8A)
+- [Comment désherber naturellement le jardin](https://www.rustica.fr/permaculture/techniques-pour-desherber-jardin,6438.html)
+- [Désherbant naturel : vinaigre blanc, gros sel ou ortie. Fabriquez le chez vous !](https://www.agryco.com/blog/cultures/desherbant-naturel)
+- [Désherbage naturel : quelles solutions ?](https://www.gerbeaud.com/jardin/jardinage_naturel/desherbage-naturel-solutions,2321.html)
+- [Solutions écologiques de désherbage](https://www.gerbeaud.com/jardin/jardinage_naturel/desherber-solutions-bio.php)
+
 ## Frangipanier
 
 Aka plumeria

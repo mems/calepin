@@ -3800,6 +3800,14 @@ Natural inline list (eg.: "1, 2 and 3")
 arr.reduce((result, item, index, items) => (index == 0 ? result.push(item) : result.push(index >= items.length - 1 ? " and " : ", ", item), result), []);
 ```
 
+## Array chunks
+
+```js
+function toChunks(arr, chunkSize) {
+	return arr.reduce((acc, _, index, a) => (index % chunkSize === 0 && acc.push(a.slice(index, index + chunkSize)), acc), []);
+}
+```
+
 ## To integer
 
 ```js

@@ -186,6 +186,10 @@ Blocs de montage de précision, aka 1-2-3 blocks
 - [23 Hole 1-2-3 Blocks — Taylor Toolworks](https://taytools.com/collections/tools-machine-tools/products/taytools-1-2-3-matched-pair-1-2-3-23-holes-hardened-steel?variant=39259714191447)
 - [Blocs de montage de précision G 123 BS OTMT 21L03625](https://www.metiers-et-passions.com/is-bin/INTERSHOP.enfinity/WFS/MetP-France-Site/fr_FR/-/EUR/Navigation-Dispatch?R=38802&PrefixDirect=VK)
 
+### Forêt
+
+- [Percer le bois : ce qu'il faut savoir pour un résultat parfait](https://comptoir.bricozor.com/comment-bien-percer-le-bois.html)
+
 ## Cut
 
 Aka cut list, blade, teeth, CNC
@@ -193,9 +197,13 @@ Aka cut list, blade, teeth, CNC
 Lame à gouge (beaucoup de dents, alternées) pour le MDF
 
 - [OpenCutList sur L'Air du Bois](https://www.lairdubois.fr/logiciels/2-opencutlist.html)
-- [Les Plans, CutList Optimizer](https://duboisfrancaloeuvre.com/debitage-calcul-la-coupe-de-panneaux/)
-- [CutList Optimizer](https://cutlistoptimizer.com/)
+- [CutList Optimizer](https://cutlistoptimizer.com/) - `angular.element(document.body).injector().get('ClientInfo').email = "john@example.com" `
 - [Build a CNC Router : 9 Steps (with Pictures) - Instructables](https://www.instructables.com/Build-a-CNC-Router/)
+
+- [Cutlist Optimizer - optiCutter](https://www.opticutter.com/cut-list-optimizer)
+- [Optimiseur de Coupe en Ligne Gratuit | Professionnel](https://cutlist.pro/)
+
+- [Les logiciels sur L'Air du Bois](https://www.lairdubois.fr/logiciels/)
 
 ### Panel Saw
 
@@ -205,6 +213,8 @@ Lame à gouge (beaucoup de dents, alternées) pour le MDF
 
 ## Router
 
+- [TOP 60 Router Hacks | Japanese Woodworking - YouTube](https://www.youtube.com/watch?v=RDkOLzF3PPw)
+- [Un double guide de défonceuse maison - YouTube](https://www.youtube.com/watch?v=NOF0b8u6O5g)
 - [adjustable edge groove jig / no problem with groove position and panel thickness / trimmer - YouTube](https://www.youtube.com/watch?v=a4xOt9FCspU)
 - [Un double guide de défonceuse maison - YouTube](https://www.youtube.com/watch?v=NOF0b8u6O5g)
 - [Des rainures auto centrées (si, si ... ) - YouTube](https://www.youtube.com/watch?v=_5sw0mnDb2M)
@@ -253,7 +263,7 @@ Use a router:
 
 - [Comment affuter les forets à la main : conclusion, quelle méthode choisir - YouTube](https://www.youtube.com/watch?v=jgHr_R4uQ2M)
 - [Comment affuter les forets à métaux: les systèmes Drill Doctor 350X, 500x et le système Hozmann - YouTube](https://www.youtube.com/watch?v=n0CbF-QLIa8)
-- [Comment affuter les forets : le système Tormek DBS-22 - YouTube](https://www.youtube.com/watch?v=gynFltyxcPM)
+- [Comment affuter les les : le système Tormek DBS-22 - YouTube](https://www.youtube.com/watch?v=gynFltyxcPM)
 
 ## Repair and clean tools
 
@@ -303,9 +313,13 @@ Restauration
 
 - [Restauration d'armoire de mélamine - Ardec - Produits pour bois](https://ardec.ca/forums/23/restauration-darmoire-de-melamine)
 
+## Insert
+
+- [Foolproof Threaded Insert Installation - YouTube](https://www.youtube.com/watch?v=iSana9VhXXU)
+
 ## Joints
 
-Aka joinery
+Aka joinery, fixing, assembly
 
 - [Butt Joint - DT Online](https://wiki.dtonline.org/index.php/Butt_Joint)
 - [Category:Wood Joints - DT Online](https://wiki.dtonline.org/index.php/Category:Wood_Joints)
@@ -359,6 +373,38 @@ Screw:
 - prépercer à un diamètre de 0,5/1mm inferieur à celui de la vis
 - [Calcul de résistance des vis à bois | Comme un pingouin dans le désert](https://web.archive.org/web/20230330134034/https://www.comme-un-pingouin-dans-le-desert.fr/calcul-de-resistance-des-vis-a-bois)
 - [Conseils bricolage - Comment choisir le diamètre et la longueur d'une vis ? - YouTube](https://www.youtube.com/watch?v=-SIreDtSZI4)
+- [Diamètre et longueur d’une vis, apprenons à bien estimer les dimensions nécessaires ?](https://www.rocket.eu/conseils/estimer_dimensions_vis_bois/)
+- [Comment choisir entre tous les revêtements de vis ROCKET existants ?](https://www.rocket.eu/conseils/choisir_le_revetement-vis/)
+- [Quelle Vis à Bois Choisir? Conseils et Caractéristiques Techniques](https://comptoir.bricozor.com/comment-choisir-la-bonne-vis-pour-le-bois.html)
+- [Choisir la bonne vis pour votre projet | RONA](https://www.rona.ca/fr/atelier/guides/choisir-vis)
+- [Les vis Les guides de la Construction Bois](https://constructionbois.bilp.fr/guide-construction-bois/connaitre-choisir-materiaux/fixations/vis)
+
+Glue
+
+- [syntheses sur les colles - YouTube](https://www.youtube.com/watch?v=pLw5LzgNqYs)
+- [Microsoft Word - IF-11_COLLES_CLASSIFICATION.doc - denbraven-france-download-classification-adhesives-wood-assemblies.pdf](https://www.bostik.com/files/live/sites/shared_bostik/files/documents-brochures/France/Documents/C%26C/denbraven-france-download-classification-adhesives-wood-assemblies.pdf)
+- [Produit-Rectavit.docx](https://docs.google.com/document/d/1Hjna1mMDIJmLhCFmXVkKpVu4PsJOqcJd/mobilebasic) - matrice utilisation des différents produits
+- [quel quantité de colle pour coller le bois - YouTube](https://www.youtube.com/watch?v=J1ir53B4Pks)
+
+> ## La règle générale pour le bois
+>
+> Pour assembler deux pièces de bois, la vis doit pénétrer dans la pièce de réception sur une profondeur égale à au moins 2× le diamètre de la vis — mais en pratique on vise 2,5× à 3× le diamètre pour une bonne tenue.
+>
+> Formule : Longueur = épaisseur pièce à fixer + (2,5 à 3 × diamètre de vis)
+>
+> Exemple : fixer une planche de 20 mm avec une vis de 4 mm de diamètre → longueur minimale = 20 + (2,5 × 4) = 20 + 10 = 30 mm. On choisira une vis de 35 ou 40 mm.
+>
+> [...]
+>
+> ## Tableau pratique : longueurs courantes vis à bois
+>
+> Épaisseur à fixer	Diamètre recommandé	Longueur min.	Longueur conseillée
+> 10 mm	3,5 mm	20 mm	25 mm
+> 18 mm	4 mm	30 mm	40 mm
+> 25 mm	5 mm	40 mm	50 mm
+> 40 mm	6 mm	55 mm	70 mm
+>
+> — [Quelle longueur de vis choisir ? Méthode de calcul | Marleva](https://www.marleva.net/contenu/27-comment-calculer-longueur-vis)
 
 - [\[Pas à pas\] Gabarit à tenon et mortaise - Une première idée de mortaiseuse par Toutenbois sur L'Air du Bois](https://www.lairdubois.fr/pas-a-pas/articles/43.html)
 
@@ -405,3 +451,68 @@ Screw:
 ## Frame
 
 - [\[Pas à pas\] Notions de base de charpente pour L'Air du Bois par sylvainlefrancomtois sur L'Air du Bois](https://www.lairdubois.fr/pas-a-pas/489-notions-de-base-de-charpente-pour-lair-du-bois.html)
+
+## Cabinet
+
+Aka caisson
+
+- CP/contre plaqué bouleau 18mm min
+- 8mm pour fond de caisson, encastré dans les montant de 5 mm https://youtu.be/agrf8fl78sI?t=683
+- jeu entre les portes 3mm à 5mm (cf. tailles de poigné font généralement 597mm ou 595 ex. [Poignée Profil 768 aluminium Inox anodisé brossé - Foussier](https://www.foussier.fr/poignee-profil-768-aluminium-inox/sp1005861-a1030131) [Poignée profil Lamezia | Legallais](https://www.legallais.com/produit/poignee-profil-lamezia/78886))
+- [AVIS DE MENUISIER : CONTREPLAQUÉ DE BOULEAU - YouTube](https://www.youtube.com/watch?v=dx4mu0MRRf0)
+- [Un meuble de salon en bois contreplaqué bouleau fait main !](https://www.partedis.com/realisation/un-meuble-de-salon-en-contreplaque/) - [@oakvince | Voila la fabrication du meuble du salon ! Contreplaqué de bouleau et @finsa_bv #fibracolor de chez @partedis_home Lorient ! Finition... | Instagram](https://www.instagram.com/oakvince/p/B-9mqgcj_jJ/?img_index=10)
+- [STOP overbuilding cabinets - YouTube](https://www.youtube.com/watch?v=KmM6DOy0aMc)
+- [Beginners guide to frameless upper cabinets - YouTube](https://www.youtube.com/watch?v=MzBmkRYb8tA)
+- [How YOU Should Be Cutting Plywood - YouTube](https://www.youtube.com/watch?v=X0r_rkXtSrw)
+- [Must Have Tools for Cabinet Making and Furniture Building](https://www.woodshopdiaries.com/must-have-tools-for-cabinet-furniture-making/)
+- [DIY Kitchen Cabinets--{Made From Only Plywood!}](https://www.woodshopdiaries.com/how-to-build-your-own-diy-kitchen-cabinets-2/)
+- [The Easiest Way to Cut Down Plywood Sheets--{Without a Table Saw!}](https://www.woodshopdiaries.com/cut-down-plywood-sheets-with-circular-saw/)
+- [How to Install Concealed Hinges--The Complete Guide!](https://www.woodshopdiaries.com/how-to-install-concealed-hinges-cabinet-hardware/)
+- [How to Build Garage Cabinets | Building Out Sam's Workshop! - YouTube](https://www.youtube.com/watch?v=NGL1tR_VxYI)
+- [Design and Build Kitchen Cabinets like a PRO - YouTube](https://www.youtube.com/watch?v=np5NoOSMQ7c&list=PLubIXu5zYL28mBNr_4RqYVKKkwaZhU0gl&index=6)
+- [How to make Drawers for Cabinets - YouTube](https://www.youtube.com/watch?v=Ss1c2Z2l7nY&list=PLubIXu5zYL28mBNr_4RqYVKKkwaZhU0gl&index=8)
+- [I can't believe building custom cabinets was this easy - YouTube](https://www.youtube.com/watch?v=XtfoThdGU2w)
+- [10 Tips and Tools for Building Better Cabinets - YouTube](https://www.youtube.com/watch?v=Vey9ZclCFMI)
+- [Are cheap plywood cabinets even possible in 2023? - YouTube](https://www.youtube.com/watch?v=4RWNuhBpTck)
+- [How to Make Dead Simple Drawers - No Nails and No Screws - YouTube](https://www.youtube.com/watch?v=C7_bmT8r6zk)
+- [The fast and easy half-half-half drawer construction method - YouTube](https://www.youtube.com/watch?v=HQXHzvJNsoA)
+- [I Made a PLYWOOD Kitchen look like THIS - YouTube](https://www.youtube.com/watch?app=desktop&v=jNNvP72MyCk)
+- [Bad cabinet building advice - YouTube](https://www.youtube.com/watch?v=xzzOZF48aJw)
+- [MEUBLES EN KIT : dressings faciles - YouTube](https://www.youtube.com/watch?v=smH_CRw8_Yo)
+- [TUTO : COMMENT FAIRE DES CAISSONS EN MÉLAMINÉ FACILES ? - YouTube](https://www.youtube.com/watch?v=Nrz_FyfEPk0)
+- [TUTO : COMMENT FAIRE DES FACADES DE TIROIRS FACILES - YouTube](https://www.youtube.com/watch?v=a4TxdVG5gMs)
+- [This CLEVER ROUTER TRICK Might Be THE END of Jigs In My Shop / How to Route a Dado / Woodworking - YouTube](https://www.youtube.com/watch?app=desktop&v=Q8lmfuegIIA&si=tIZmxKJEDMQtgUFl) - faire une rainure de la largueur exact de l'épaisseur d'une planche
+- viser un planche au mur pour pouvoir viser dessus
+- [Beginners guide to frameless upper cabinets - YouTube](https://www.youtube.com/watch?v=MzBmkRYb8tA)
+- [STOP struggling to get level cabinets - YouTube](https://www.youtube.com/watch?v=4Xh3dmfrrd8) - faire une base et la mettre à niveau
+- [I Built a Kitchen! // Tiny Apartment Ep.4 - YouTube](https://www.youtube.com/watch?v=mZYpvbrxHxk)
+- [Pull-out Pantry // Tiny Apartment Build Ep. 13 - YouTube](https://www.youtube.com/watch?v=I-gkXtSSKHM&t=1s)
+- [I Built a Wardrobe! // Tiny Apartment Build Ep.12 - YouTube](https://www.youtube.com/watch?v=_fq0hMSrWbM)
+- [How to Make a Bathroom Sink Vanity Unit // Tiny Apartment Build - Ep.1 - YouTube](https://www.youtube.com/watch?v=RVA07--tRy8&t=3s)
+- [The Saga Has Ended - Tiny Apartment Final Steps - YouTube](https://www.youtube.com/watch?v=R12BpT6AfWM)
+- [How to Build a Simple Pantry Cabinet with Pull Out Shelves - YouTube](https://www.youtube.com/watch?v=UyxOzF6KOYg)
+- [How to Build Base Cabinets with Face Frames--EASY! - YouTube](https://www.youtube.com/watch?v=j52AlYLT-UU)
+- [How to Build Basic Upper Cabinets | EASY DIY Wall Cabinets - YouTube](https://www.youtube.com/watch?v=B0O-ZGfAcW0)
+- [Charnières : guide complet pour choisir le modèle parfait - Lanselle - Découpe](https://lanselle-decoupe.fr/charnieres-guide-complet-pour-choisir-le-modele-parfait/)
+- [Design and Build Kitchen Cabinets like a PRO - YouTube](https://www.youtube.com/watch?v=np5NoOSMQ7c)
+- [Cabinets are expensive. Do this instead. - YouTube](https://www.youtube.com/watch?app=desktop&v=Av0K0TRhbhw) - contour qui épouse le mur
+- [Minimal Built-in Cabinets - YouTube](https://www.youtube.com/watch?v=mxOhHhDhqi4)
+- ...
+	- [Cabinetry Basics Part 1 \[video 435\] - YouTube](https://www.youtube.com/watch?v=3N_T-YpkBCg)
+	- [Cabinetry Basics Part 2 - Screws or Nails? \[video 436\] - YouTube](https://www.youtube.com/watch?v=LPGH_BhIzZg)
+	- [Base Cabinet Basics \[*Ad\] \[video 547\] - YouTube](https://www.youtube.com/watch?v=XQNeiPvEQ1I)
+	- [Peter Millard - YouTube](https://www.youtube.com/@10MinuteWorkshop/featured)
+- [Cabinet Making Instruction - YouTube](https://www.youtube.com/playlist?list=PLTPzh0trc21tQmcSb-lUUtmvShUiHnZd0)
+- [Fabrication d'une CUISINE à gorges (LES CAISSONS) - YouTube](https://www.youtube.com/watch?v=agrf8fl78sI)
+- [Make a custom-made under stairs sliding shoe cabinet - YouTube](https://www.youtube.com/watch?v=Ff-33ATqM-k)
+- [Cabinets are expensive. Do this instead. - YouTube](https://www.youtube.com/watch?v=Av0K0TRhbhw)
+- [How to Make Easy Workshop Drawers from 1 Sheet of Plywood with Basic Tools - Free Cutting List - YouTube](https://www.youtube.com/watch?v=AA92UL7BDO4)
+- [\[Pas à pas\] Les caissons par Bonbonveronbi sur L'Air du Bois](https://www.lairdubois.fr/pas-a-pas/1085-les-caissons.html)
+- [\[Question\] Technique d'assemblage de fond de caisson par Vianney - VICA sur L'Air du Bois](https://www.lairdubois.fr/questions/4180-technique-dassemblage-de-fond-de-caisson.html)
+
+- [Un caisson Bass reflex sur-mesure en MDF scié | TOSIZE.fr](https://www.tosize.fr/diy/projets/un-caisson-bass-reflex-sur-mesure-en-mdf-scie-par-valery)
+- [Plan de réalisation de caisson de basse 46 cm - Astuces Pratiques](https://www.astuces-pratiques.fr/electronique/plan-de-realisation-de-caisson-de-basse-46-cm)
+
+## Lathe
+
+- [Homemade Drill powered wood turning lathe #diyproject #homemade #diy #project - YouTube](https://www.youtube.com/shorts/MWh-OUfBMZk)

@@ -154,6 +154,13 @@ Aka étiquette, systèmes de marquage
 - [This $.07 Upgrade Will Save You Hours - YouTube](https://www.youtube.com/watch?v=7W--YEYzQQY) - 3M 710W
 - [Les abrasifs, welcome to the jungle ! - YouTube](https://www.youtube.com/watch?v=aAga8vAZEqo)
 
+## Seal
+
+Aka gasket
+
+- [Comment choisir le bon joint pour une fenêtre ou une porte ?](https://www.aucomptoirdelaquincaillerie.fr/guide-complet-comment-choisir-le-bon-joint-pour-une-fenetre-ou-une-porte-m66055.html#types-joints)
+- [Gasket - Wikipedia](https://en.wikipedia.org/wiki/Gasket)
+
 ## Plastic
 
 - [How to fix any broken plastic - YouTube](https://www.youtube.com/watch?v=06XeF1HBazs)

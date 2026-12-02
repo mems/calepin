@@ -299,6 +299,8 @@ Purée romarin + ciboulette ? + beurre (bcp)
 > 6. Versez une belle cuillère à soupe dans chaque compartiment de votre gaufrier
 > 7. Refermez et laissez cuire jusqu'à ce que vos gaufres est une jolie couleur dorée
 
+5:00 minutes pour un gaufrier 750W
+
 ### Patidou cocotte
 
 - [Patidou cocotte (ludique et gourmand) - Au Fil du Thym](https://web.archive.org/web/20210119181827/https://aufilduthym.fr/patidou-cocotte-patidou-oeuf/)
@@ -458,8 +460,10 @@ En 2 temps dans la graisse de boeuf :
 ### Pomme de terre
 
 Chaire ferme : cuisson au four, salade, vapeur
-Chaire farineuse : purée, frites
+Chaire fondante : purée et gratin, plats mijotés
+Chaire farineuse : frites, gnocchis
 
+Frites :
 Binje
 Fontenay
 BF15
@@ -468,6 +472,29 @@ See also
 
 - [Frites](#frites)
 - [POMMES DE TERRE : la variété change-t-elle VRAIMENT tout ? - YouTube](https://www.youtube.com/watch?v=jRGOPB805Tg)
+- [Liste de variétés de pommes de terre — Wikipédia](https://fr.wikipedia.org/wiki/Liste_de_vari%C3%A9t%C3%A9s_de_pommes_de_terre)
+
+### Riz
+
+- le riz aura tendance à tripler de volume durant la cuisson.
+- cuisson pîlaf : faire revenir le riz dans de l'huile jusqu'à ce qu'il devienne translucide, puis cuisson classique (volumes : 1 riz, 1,5 eau)
+- tremper le riz pendant 30 minutes peut réduire le temps de cuisson et améliorer la texture, surtout pour le riz brun
+
+A la cocotte minute :
+
+- rincer le riz à l'eau froide, surtout le riz blanc
+- verser 1,5 volume d'eau par volume de riz cru sec, du sel et un peu de beurre
+- faire chauffer à feu vif (ce qui fait monter la pression)
+- lors ce que la pression est haute (sifflement continu), mettre sur feu doux
+- puis laisser cuire le temps suffisant :
+	- riz au jasmin : 1 minute
+	- riz blanc : 4 minutes
+	- riz brun : 12 minutes
+	- riz sauvage : 15 minutes
+- il est possible de laisser le riz encore 10 minutes le temps en laissant la pression redescendre pour qu'il cuise un peu plus
+
+- [Cuisson du riz — Wikipédia](https://fr.wikipedia.org/wiki/Cuisson_du_riz)
+- [Cuiseur de riz — Wikipédia](https://fr.wikipedia.org/wiki/Cuiseur_de_riz)
 
 ### Lasagnes
 

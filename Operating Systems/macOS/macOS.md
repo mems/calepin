@@ -31,7 +31,7 @@ purge
 - [Format SparseBundle](../../Formats,%20encoding%20and%20protocols/Sparse%20bundle/Sparse%20bundle.md)
 - [An Easier Way to Set Up Time Machine to Back Up to a Networked Windows Computer](http://lifehacker.com/5691649/an-easier-way-to-set-up-time-machine-to-back-up-to-a-networked-windows-computer)
 
-- [I learned all about Time (Machine) so you don't have to | The Occasional Blog](http://mike.peay.us/blog/archives/248)
+- [I learned all about Time (Machine) so you don’t have to - The Occasional Blog](https://mike.peay.us/blog/archives/248)
 - [Mass Deploying Time Machine in Mac OS X Lion | krypted.com](http://krypted.com/mac-security/mass-deploying-time-machine/)
 - [Time Machine 10.8 – Part 3 – Advanced Features > Amsys](http://www.amsys.co.uk/2013/04/time-machine-10-8-part-3-advanced-features/)
 - `sudo log stream --predicate 'subsystem=="com.apple.TimeMachine"' --info` (to exit: enter `exit` + return)
@@ -295,6 +295,7 @@ See also
 - [osx - On OS X, what files are excluded by rule from a Time Machine backup? - Ask Different](http://apple.stackexchange.com/questions/25779/on-os-x-what-files-are-excluded-by-rule-from-a-time-machine-backup)
 - [backup - How to force a Time Machine deep traversal? - Ask Different](http://apple.stackexchange.com/questions/43631/how-to-force-a-time-machine-deep-traversal)
 - Inspect bytecode of CCleanerLib, contains debug symbols
+- [macOS Spotlight | Fiji books](https://www.fijibooks.com/informatique/macos) - Ignore Spotlight to index "/Volumes/Sauvegardes de $MACHINE"
 
 #### General
 
@@ -585,7 +586,6 @@ This format is often created to backup on a shared network volume (that is not H
 
 Mount it (db click in Finder) and
 
-
 ```sh
 sudo tmutil setdestination /Volumes/name-of-the-mounted-sparsebundle
 ```
@@ -740,6 +740,7 @@ See also if it use SMB Shares, it could be slow itself (due to protocol version 
 - https://github.com/jamespayne/time-machine-sparse-bundle-fix and https://github.com/Parkcomm/time-machine-sparce-bundle-fix
 - https://gist.github.com/dipdi/fedb28652f8e7de2b11b
 - [micxer/time-machine-sparse-bundle-fix: Time Machine Sparsebundle Fix](https://github.com/micxer/time-machine-sparse-bundle-fix) - "Time Machine completed a verification of your backups. To improve reliability, Time Machine must create a new backup for you." fix
+- "Impossible d’accéder à l’image disque de sauvegarde « %s.sparsebundle » (erreur 49180)." `sudo rm -rf /Volumes/Sauvegardes\ de\ *`. Maybe it's needed to remove all TM destinations
 
 ### Time Machine Volume on Network
 
@@ -3319,6 +3320,11 @@ Right click to remove prefpane
 - (old, replace by SwiftDefaultApps) [Rubicode - RCDefaultApp](https://web.archive.org/web/20200312011847/http://www.rubicode.com/Software/RCDefaultApp/)  - "allows a user to set the default application used for various URL schemes, file extensions, file types, MIME types, and [Uniform Type Identifiers / UTIs](#uniform-type-identifier)"
 - [Arcana Research - StartupSound.prefPane](http://www5e.biglobe.ne.jp/~arcana/StartupSound/index.en.html) - "controls the volume of the startup sound of your Macintosh computer"
 - `/System/Library/CoreServices/Applications/Archive Utility.app/Contents/Resources/Archives.prefPane`
+
+## Keychain
+
+- [Allow app access to the keychain login item manually | Dipak's Docs Diary](https://docs.dipak.tech/troubleshooting-fixes/macos/always-allow-keychain-access-for-app) - for errors like "The keychain is not available" or "<APP> wants to access key "<KEY>" in you keychain \[Always Allow\] \[Deny\] \[Allow\]"
+- [If your Mac keeps asking for your keychain password](https://imazing.com/guides/if-your-mac-keeps-asking-for-your-keychain-password)
 
 ## Quicklook generators
 

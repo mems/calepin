@@ -387,3 +387,22 @@ See [Android TV apps](Android#android-tv-apps)
 - [Netflix - Android Apps on Google Play](https://play.google.com/store/apps/details?id=com.netflix.mediaclient) - Android TV version
 - [Netflix APKs - APKMirror](https://www.apkmirror.com/apk/netflix-inc/netflix/)
 - [Netflix APKs - APKMirror](https://www.apkmirror.com/apk/netflix-inc/netflix-android-tv/)
+
+## Test de débit
+
+```sh
+dlspeed=$(echo -n "scale=2; " && curl --connect-timeout 8 -s -k -L http://mafreebox.freebox.fr/gen/10G -w "%{speed_download}" -o /dev/null | sed "s/\,/\./g" && echo "/1048576"); echo "$dlspeed" | bc -q | sed "s/$/ MB\/sec/;s/^/\tDownload Speed\: /";
+```
+
+- [\[Mémo\] Test débit réseau local avec la Freebox Pop | Forum des NAS : Synology, Qnap, Asustor...](https://www.forum-nas.fr/threads/m%C3%A9mo-test-d%C3%A9bit-r%C3%A9seau-local-avec-la-freebox-pop.22094/)
+
+## Certificats
+
+- *.fbxos.fr
+
+Mais pas *.freeboxos.fr, qui utilise Let's Encrypt
+
+- [FS#39716 : Erreur de Certificat TLS](https://dev.freebox.fr/bugs/task/39716)
+- [Installer les certificats racine (ROOT CA) de la freebox - Forum](https://www.mageialinux-online.org/forum/topic-28935-installer-les-certificats-racine-root-ca-de-la-freebox.php)
+- [Developper API Documentation — FreeboxOS Gateway api 9ba63963 documentation](https://dev.freebox.fr/sdk/os/#https-access) - Root CA certificates "Freebox ECC Root CA" (ECDSA) and "Freebox Root CA" (RSA)
+- FreeboxOS > Déveloper > Developer API Documentation > HTTPS Access

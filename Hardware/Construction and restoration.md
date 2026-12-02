@@ -412,6 +412,10 @@ Tous fabriqué par Tanos ?
 
 - [Systainer : rangements modulables, pratiques et résistant \[GUIDE\]](https://nopanic.fr/stockage-systainer/)
 
+Autre types
+
+- L-BOXX: Sortimo, BOSCH, Gedore, Förch et fischer.
+
 ## Issues
 
 - [⚠️ VIE DE CHANTIER : Respecter Le peintre et son travail ! bosser pour constructeurs c'est compliqué - YouTube](https://www.youtube.com/watch?v=u-yI9NKlnEE&list=PLQjA7bAfm97P_mTJHqPdjrsbJfbwg76wS&index=32)
